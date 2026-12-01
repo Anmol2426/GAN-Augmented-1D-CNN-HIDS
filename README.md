@@ -87,22 +87,31 @@
 ### 1. Live HIDS Monitor & Packet Stream
 *Real-time packet intrusion probability curve, dynamic decision threshold slider, evasion jitter stress-tester, and live packet table.*
 
-![Live HIDS Monitor](docs/screenshots/tab1_live_monitor.png)
+<img width="1792" height="226" alt="image" src="https://github.com/user-attachments/assets/0d22e4d1-788a-42ca-a2ba-d3d6e5ba6e3c" />
+<img width="1773" height="887" alt="image" src="https://github.com/user-attachments/assets/31e7488f-9e0d-47a5-b0ec-9bc332f60639" />
+<img width="1781" height="747" alt="image" src="https://github.com/user-attachments/assets/c298962b-3453-40e5-8047-86d48dbc8c26" />
 
 ### 2. GAN Training & Loss Curves
 *500-epoch Generator vs. Discriminator binary cross-entropy convergence, baseline vs. GAN attack profile contrast, and 1D-CNN validation curves.*
 
-![GAN Training Curves](docs/screenshots/tab2_gan_curves.png)
+<img width="1795" height="432" alt="image" src="https://github.com/user-attachments/assets/42f6b6af-54dd-4b6f-b51d-d1ed57e2d29e" />
+<img width="1776" height="586" alt="image" src="https://github.com/user-attachments/assets/98348984-b1bc-4fd9-8c64-c8909bba8f38" />
+<img width="1780" height="443" alt="image" src="https://github.com/user-attachments/assets/0e66799b-bb86-43c7-9f04-750090d41d16" />
 
 ### 3. Model Telemetry & AI Performance Audit
 *Automated deployment readiness diagnostics, 2×2 Validation Confusion Matrix (`TP / TN / FP / TN`), Jensen-Shannon fidelity audit, and historical checkpoint log.*
 
-![Model Telemetry Audit](docs/screenshots/tab3_telemetry_audit.png)
+<img width="1802" height="546" alt="image" src="https://github.com/user-attachments/assets/70df7cf4-a4f9-42fe-889e-e019ef25af51" />
+<img width="1792" height="533" alt="image" src="https://github.com/user-attachments/assets/70e2e7c4-e2a3-4068-9814-8b2cd85d0199" />
+<img width="1793" height="516" alt="image" src="https://github.com/user-attachments/assets/f7264823-5a6e-412d-a3a3-16c34a3ad029" />
+<img width="1780" height="773" alt="image" src="https://github.com/user-attachments/assets/d11c268c-aff0-4151-8dbc-1d4de82a9041" />
 
 ### 4. Synthetic Traffic Sandbox & Realism Benchmark
 *Standalone 100% GAN-generated packet stream inspector and side-by-side statistical benchmark against real Scapy network scans.*
 
-![Synthetic Traffic Sandbox](docs/screenshots/tab4_sandbox.png)
+<img width="1802" height="556" alt="image" src="https://github.com/user-attachments/assets/b904e3d3-8245-49b6-a348-e605afc4cac6" />
+<img width="1787" height="631" alt="image" src="https://github.com/user-attachments/assets/1ad8754f-66a5-49e6-835d-1ce523ba07e2" />
+<img width="1793" height="688" alt="image" src="https://github.com/user-attachments/assets/6c23d0db-de5d-4739-8147-6693ca1f7f50" />
 
 ---
 
